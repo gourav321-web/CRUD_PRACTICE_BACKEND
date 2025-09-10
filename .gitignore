@@ -1,0 +1,31 @@
+# Node modules (heavy dependency folder, never push)
+node_modules/
+
+# Environment variables (API keys, DB credentials)
+.env
+.env.local
+.env.*.local
+
+# Logs (debugging ke liye hote hain, git par zaroori nahi)
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / cache files
+dist/
+build/
+.cache/
+coverage/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE config
+.vscode/
+.idea/
+*.swp
+*.swo
